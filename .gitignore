@@ -1,2 +1,5 @@
 *.mov
 __pycache__/
+*.mov
+*.mp4
+__pycache__/
